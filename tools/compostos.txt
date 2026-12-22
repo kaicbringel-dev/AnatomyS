@@ -1,0 +1,56 @@
+# id ~ nome|sinônimos ~ latim ~ categoria ~ nível ~ peças (inglês, separadas por ;)
+biceps-braquial ~ Músculo bíceps braquial|bíceps ~ Musculus biceps brachii ~ musculos ~ 1 ~ Short head of biceps brachii;Long head of biceps brachii
+triceps-braquial ~ Músculo tríceps braquial|tríceps ~ Musculus triceps brachii ~ musculos ~ 1 ~ Medial head of triceps brachii;Lateral head of triceps brachii;Long head of triceps brachii
+deltoide ~ Músculo deltoide ~ Musculus deltoideus ~ musculos ~ 1 ~ Clavicular part of deltoid muscle;Scapular spinal part of deltoid muscle;Acromial part of deltoid muscle
+trapezio ~ Músculo trapézio ~ Musculus trapezius ~ musculos ~ 1 ~ Transverse part of trapezius muscle;Ascending part of trapezius muscle;Descending part of trapezius muscle
+peitoral-maior ~ Músculo peitoral maior ~ Musculus pectoralis major ~ musculos ~ 1 ~ Clavicular head of pectoralis major muscle;Sternocostal head of pectoralis major muscle;(Abdominal part of pectoralis major muscle)
+gastrocnemio ~ Músculo gastrocnêmio|gêmeos da perna|panturrilha ~ Musculus gastrocnemius ~ musculos ~ 1 ~ Lateral head of gastrocnemius;Medial head of gastrocnemius
+biceps-femoral ~ Músculo bíceps femoral|bíceps da coxa ~ Musculus biceps femoris ~ musculos ~ 1 ~ Short head of biceps femoris;Long head of biceps femoris
+masseter ~ Músculo masseter ~ Musculus masseter ~ musculos ~ 1 ~ Superficial part of masseter;Deep part of masseter
+pterigoideo-lateral ~ Músculo pterigóideo lateral ~ Musculus pterygoideus lateralis ~ musculos ~ 2 ~ Inferior head of lateral pterygoid muscle;Superior head of lateral pterygoid muscle
+orbicular-olho ~ Músculo orbicular do olho|orbicular dos olhos ~ Musculus orbicularis oculi ~ musculos ~ 1 ~ Orbital part of orbicularis oculi;Palpebral part of orbicularis oculi
+flexor-ulnar-carpo ~ Músculo flexor ulnar do carpo ~ Musculus flexor carpi ulnaris ~ musculos ~ 2 ~ Humeral head of flexor carpi ulnaris;Ulnar head of flexor carpi ulnaris
+extensor-ulnar-carpo ~ Músculo extensor ulnar do carpo ~ Musculus extensor carpi ulnaris ~ musculos ~ 2 ~ Humeral head of extensor carpi ulnaris;Ulnar head of extensor carpi ulnaris
+flexor-superficial-dedos ~ Músculo flexor superficial dos dedos ~ Musculus flexor digitorum superficialis ~ musculos ~ 2 ~ Humero-ulnar head of flexor digitorum superficialis;Radial head of flexor digitorum superficialis
+pronador-redondo ~ Músculo pronador redondo ~ Musculus pronator teres ~ musculos ~ 2 ~ Superficial head of pronator teres;Deep head of pronator teres
+adutor-polegar ~ Músculo adutor do polegar ~ Musculus adductor pollicis ~ musculos ~ 2 ~ Oblique head of adductor pollicis;Transverse head of adductor pollicis
+flexor-curto-polegar ~ Músculo flexor curto do polegar ~ Musculus flexor pollicis brevis ~ musculos ~ 2 ~ Superficial head of flexor pollicis brevis;Deep head of flexor pollicis brevis
+adutor-halux ~ Músculo adutor do hálux ~ Musculus adductor hallucis ~ musculos ~ 2 ~ Transverse head of adductor hallucis;Oblique head of adductor hallucis
+flexor-curto-halux ~ Músculo flexor curto do hálux ~ Musculus flexor hallucis brevis ~ musculos ~ 2 ~ Medial head of flexor hallucis brevis;Lateral head of flexor hallucis brevis
+digastrico ~ Músculo digástrico ~ Musculus digastricus ~ musculos ~ 2 ~ Anterior belly of digastric muscle;Posterior belly of digastric muscle;Intermediate tendon of digastric muscle
+cricotireoideo ~ Músculo cricotireóideo ~ Musculus cricothyroideus ~ musculos ~ 2 ~ Oblique part of cricothyroid muscle;Straight part of cricothyroid muscle
+quadriceps ~ Músculo quadríceps femoral|quadríceps ~ Musculus quadriceps femoris ~ musculos ~ 1 ~ Rectus femoris muscle;Vastus medialis muscle;Vastus lateralis muscle;Vastus intermedius muscle
+iliopsoas ~ Músculo iliopsoas ~ Musculus iliopsoas ~ musculos ~ 1 ~ Psoas major;Iliacus muscle
+eretor-espinha ~ Músculo eretor da espinha|eretores da espinha|paravertebrais ~ Musculus erector spinae ~ musculos ~ 1 ~ Iliocostalis thoracis muscle;Iliocostalis lumborum muscle;Iliocostalis colli muscle;Spinalis capitis muscle;Spinalis thoracis muscle;Spinalis colli muscle;Longissimus colli muscle;Longissimus capitis muscle;Longissimus thoracis muscle
+esterno ~ Esterno|osso esterno ~ Sternum ~ ossos ~ 1 ~ Manubrium of sternum;Body of sternum;Xiphoid process
+metacarpais ~ Ossos metacarpais|metacarpos|metacarpo ~ Ossa metacarpi ~ ossos ~ 1 ~ First metacarpal bone;Second metacarpal bone;Third metacarpal bone;Fourth metacarpal bone;Fifth metacarpal bone
+metatarsais ~ Ossos metatarsais|metatarsos|metatarso ~ Ossa metatarsi ~ ossos ~ 1 ~ First metatarsal bone;Second metatarsal bone;Third metatarsal bone;Fourth metatarsal bone;Fifth metatarsal bone
+falanges-proximais-mao ~ Falanges proximais da mão ~ Phalanges proximales manus ~ ossos ~ 1 ~ Proximal phalanx of first finger of hand;Proximal phalanx of second finger of hand;Proximal phalanx of third finger of hand;Proximal phalanx of fourth finger of hand;Proximal phalanx of fifth finger of hand
+falanges-medias-mao ~ Falanges médias da mão ~ Phalanges mediae manus ~ ossos ~ 1 ~ Middle phalanx of second finger of hand;Middle phalanx of third finger of hand;Middle phalanx of fourth finger of hand;Middle phalanx of fifth finger of hand
+falanges-distais-mao ~ Falanges distais da mão ~ Phalanges distales manus ~ ossos ~ 1 ~ Distal phalanx of first finger of hand;Distal phalanx of second finger of hand;Distal phalanx of third finger of hand;Distal phalanx of fourth finger of hand;Distal phalanx of fifth finger of hand
+falanges-proximais-pe ~ Falanges proximais do pé ~ Phalanges proximales pedis ~ ossos ~ 1 ~ Proximal phalanx of first finger of foot;Proximal phalanx of second finger of foot;Proximal phalanx of third finger of foot;Proximal phalanx of fourth finger of foot;Proximal phalanx of fifth finger of foot
+vertebras-cervicais ~ Vértebras cervicais ~ Vertebrae cervicales ~ ossos ~ 1 ~ Atlas (C1);Axis (C2);Vertebra C3;Vertebra C4;Vertebra C5;Vertebra C6;Vertebra C7
+vertebras-toracicas ~ Vértebras torácicas ~ Vertebrae thoracicae ~ ossos ~ 1 ~ Vertebra T1;Vertebra T2;Vertebra T3;Vertebra T4;Vertebra T5;Vertebra T6;Vertebra T7;Vertebra T8;Vertebra T9;Vertebra T10;Vertebra T11;Vertebra T12
+vertebras-lombares ~ Vértebras lombares ~ Vertebrae lumbales ~ ossos ~ 1 ~ Vertebra L1;Vertebra L2;Vertebra L3;Vertebra L4;Vertebra L5
+costelas-verdadeiras ~ Costelas verdadeiras ~ Costae verae ~ ossos ~ 1 ~ First rib;Second rib;Third rib;Fourth rib;Fifth rib;Sixth rib;Seventh rib
+costelas-falsas ~ Costelas falsas ~ Costae spuriae ~ ossos ~ 1 ~ Eighth rib;Ninth rib;Tenth rib
+costelas-flutuantes ~ Costelas flutuantes ~ Costae fluctuantes ~ ossos ~ 1 ~ Eleventh rib;Twelfth rib
+cartilagens-costais ~ Cartilagens costais ~ Cartilagines costales ~ ossos ~ 1 ~ Costal cartilage of first rib;Costal cartilage of second rib;Costal cartilage of third rib;Costal cartilage of fourth rib;Costal cartilage of fifth rib;Costal cartilage of sixth rib;Costal cartilage of seventh rib;Costal cartilage of eighth rib;Costal cartilage of ninth rib;Costal cartilage of tenth rib
+pulmao-direito ~ Pulmão direito ~ Pulmo dexter ~ orgaos ~ 1 ~ Inferior lobe of right lung;Superior lobe of right lung;Middle lobe of right lung
+pulmao-esquerdo ~ Pulmão esquerdo ~ Pulmo sinister ~ orgaos ~ 1 ~ Inferior lobe of left lung;Superior lobe of left lung
+faringe ~ Faringe ~ Pharynx ~ orgaos ~ 1 ~ Laryngopharynx;Nasopharynx;Oropharynx
+hipofise ~ Hipófise|glândula pituitária|pituitária ~ Hypophysis ~ orgaos ~ 1 ~ Neurohypophysis;Adenohypophysis
+timo ~ Timo ~ Thymus ~ linfaticos ~ 1 ~ Right lobe of thymus;Left lobe of thymus
+veia-cava-inferior ~ Veia cava inferior|VCI ~ Vena cava inferior ~ veias ~ 1 ~ Inferior vena cava (thoracic part);Inferior vena cava (abdominal part)
+arteria-cerebral-media ~ Artéria cerebral média|ACM ~ Arteria cerebri media ~ arterias ~ 1 ~ Middle cerebral artery (M1-segment);Insular branches of middle cerebral artery (M2);Middle cerebral artery (M3-segment);Insular branches of middle cerebral artery (M2-segment);Middle cerebral artery (M3 segment)
+sulco-lateral ~ Sulco lateral|fissura de Sylvius|sulco de Sylvius|fissura lateral ~ Sulcus lateralis ~ encefalo ~ 1 ~ Lat_Fis-post;Lat_Fis-ant-Horizont;Lat_Fis-ant-Vertical
+sulco-precentral ~ Sulco pré-central ~ Sulcus precentralis ~ encefalo ~ 2 ~ Precentral sulcus (inferior part)*;Precentral sulcus (Superior part)*
+giro-frontal-inferior ~ Giro frontal inferior|área de Broca ~ Gyrus frontalis inferior ~ encefalo ~ 1 ~ Opercular part of inferior frontal gyrus;Triangular part of inferior frontal gyrus;Orbital part of  inferior frontal gyrus
+giro-cingulo ~ Giro do cíngulo ~ Gyrus cinguli ~ encefalo ~ 1 ~ Cingulate gyrus and sulcus (Middle posterior part);Cingulate gyrus (Posteroventral part*);Cingulate gyrus and sulcus (Posterior dorsal part);Cingulate gyrus and sulcus (Middle anterior part)
+ligamento-colateral-tibial ~ Ligamento colateral tibial|ligamento colateral medial|LCM ~ Ligamentum collaterale tibiale ~ articulacoes ~ 1 ~ Superficial part of tibial collateral ligament;Deep part of tibial collateral ligament
+ligamento-iliofemoral ~ Ligamento iliofemoral|ligamento de Bigelow ~ Ligamentum iliofemorale ~ articulacoes ~ 1 ~ Transverse part of iliofemoral ligament;Descending part of iliofemoral ligament
+ligamento-coracoclavicular ~ Ligamento coracoclavicular ~ Ligamentum coracoclaviculare ~ articulacoes ~ 1 ~ Conoid ligament;Trapezoid ligament
+dentes-incisivos ~ Dentes incisivos|incisivos ~ Dentes incisivi ~ ossos ~ 1 ~ Lower medial incisor;Upper medial incisor;Lower lateral incisor;Upper lateral incisor
+dentes-caninos ~ Dentes caninos|caninos ~ Dentes canini ~ ossos ~ 1 ~ Upper canine;Lower canine
+dentes-premolares ~ Dentes pré-molares|pré-molares ~ Dentes premolares ~ ossos ~ 1 ~ Upper first premolar;Upper second premolar;Lower first premolar;Lower second premolar
+dentes-molares ~ Dentes molares|molares ~ Dentes molares ~ ossos ~ 1 ~ Upper first molar tooth;Upper second molar tooth;Lower first molar tooth;Lower second molar tooth

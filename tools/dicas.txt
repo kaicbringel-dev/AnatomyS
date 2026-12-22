@@ -1,0 +1,549 @@
+# inglês ou id ~ nível ~ dica ~ nota clínica
+#cat ossos
+Frontal bone ~ 1 ~ Forma a testa e o teto das órbitas. ~
+Parietal bone ~ 1 ~ É par e forma a maior parte do teto e das laterais do crânio. ~
+Temporal bone ~ 1 ~ Abriga a orelha média e a interna. ~ Sua parte petrosa é o osso mais denso do corpo.
+Occipital bone ~ 1 ~ Fica na base posterior do crânio e tem o forame por onde passa o tronco encefálico. ~
+Sphenoid bone ~ 1 ~ Tem forma de borboleta e aloja a hipófise. ~ Articula-se com todos os outros ossos do neurocrânio.
+Ethmoid bone ~ 1 ~ Osso leve, entre as órbitas, atravessado pelos filetes do nervo olfatório. ~ Fraturas da lâmina cribriforme podem causar anosmia e saída de liquor pelo nariz.
+Maxilla ~ 1 ~ Sustenta os dentes superiores e contém o maior seio paranasal. ~
+Mandible ~ 1 ~ É o único osso móvel do crânio (fora os ossículos). ~
+Zygomatic bone ~ 1 ~ É a “maçã do rosto”. ~
+Nasal bone ~ 1 ~ Par de pequenas lâminas que formam o dorso do nariz. ~ É o osso da face que mais sofre fraturas.
+Lacrimal bone ~ 1 ~ É o menor osso da face, na parede medial da órbita. ~
+Palatine bone ~ 1 ~ Tem forma de L e completa a parte de trás do céu da boca. ~
+Vomer ~ 1 ~ Lâmina única que forma a parte inferior do septo nasal. O nome significa “arado”. ~
+Inferior nasal concha bone ~ 1 ~ Osso independente e enrolado, na parte baixa da parede lateral do nariz. ~
+Hyoid bone ~ 1 ~ Tem forma de U e não se articula com nenhum outro osso. ~ Sua fratura levanta suspeita de estrangulamento.
+Malleus ~ 1 ~ É o primeiro ossículo, preso à membrana timpânica. O nome vem de uma ferramenta. ~
+Incus ~ 1 ~ É o ossículo do meio. O nome vem da base onde se molda o metal. ~
+Stapes ~ 1 ~ É o menor osso do corpo e se encaixa na janela do vestíbulo. ~
+dentes-incisivos ~ 1 ~ São os da frente, com borda cortante. ~
+dentes-caninos ~ 1 ~ São pontiagudos, usados para rasgar. ~
+dentes-premolares ~ 1 ~ Ficam entre os pontiagudos e os de maior superfície de mastigação. ~
+dentes-molares ~ 1 ~ São os de trás, com várias cúspides, e trituram o alimento. ~
+Atlas (C1) ~ 1 ~ Primeira vértebra. Não tem corpo nem processo espinhoso, e sustenta o crânio. ~ O “sim” com a cabeça acontece entre ela e o occipital.
+Axis (C2) ~ 1 ~ Tem um dente que serve de pivô para a rotação da cabeça. ~ O “não” com a cabeça acontece nesta articulação.
+Vertebra C7 ~ 1 ~ É a proeminente: tem o processo espinhoso mais fácil de palpar na base do pescoço. ~
+vertebras-cervicais ~ 1 ~ São sete e têm forame no processo transverso. ~
+vertebras-toracicas ~ 1 ~ São doze e têm fóveas para as costelas. ~
+vertebras-lombares ~ 1 ~ São cinco, com os maiores corpos da coluna. ~ A punção lombar costuma ser feita entre L3 e L4 ou entre L4 e L5.
+Sacrum ~ 1 ~ Cinco vértebras fundidas, entre os ossos do quadril. ~
+Coccyx ~ 1 ~ É a ponta final da coluna. ~
+esterno ~ 1 ~ Osso plano na linha mediana do tórax, com três partes. ~ Local de punção da medula óssea e de compressão na RCP.
+Manubrium of sternum ~ 1 ~ Parte de cima do osso plano do peito, onde chega a clavícula. ~
+Body of sternum ~ 1 ~ Parte mais longa do osso plano do peito. ~
+Xiphoid process ~ 1 ~ Ponta inferior, cartilagínea no jovem. ~ Evite comprimir este ponto na RCP.
+costelas-verdadeiras ~ 1 ~ Sete pares que chegam ao esterno cada um com sua própria cartilagem. ~
+costelas-falsas ~ 1 ~ Pares 8 a 10, que se unem à cartilagem da vizinha de cima. ~
+costelas-flutuantes ~ 1 ~ Pares 11 e 12, sem ligação anterior. ~
+First rib ~ 2 ~ É a mais curta, larga e curva. Os vasos subclávios passam sobre ela. ~
+cartilagens-costais ~ 1 ~ Dão elasticidade à parede anterior do tórax. ~
+Clavicle ~ 1 ~ Tem forma de S e liga o esterno à escápula. ~ Costuma fraturar na junção dos terços médio e lateral.
+Scapula ~ 1 ~ Osso triangular e plano, nas costas, entre a 2ª e a 7ª costela. ~
+Humerus ~ 1 ~ É o único osso do braço. ~ Fratura do colo cirúrgico ameaça o n. axilar; a do corpo, o n. radial.
+Radius ~ 1 ~ No antebraço, fica do lado do polegar. ~ Sua fratura distal com desvio dorsal é a de Colles.
+Ulna ~ 1 ~ No antebraço, fica do lado do dedo mínimo e forma o cotovelo. ~
+Scaphoid bone ~ 1 ~ Osso do carpo em forma de barco, no assoalho da tabaqueira anatômica. ~ É o osso do carpo que mais fratura, com risco de necrose avascular.
+Lunate bone ~ 1 ~ Osso do carpo em forma de meia-lua. ~ É o osso do carpo que mais se luxa.
+Triquetrum bone ~ 1 ~ Osso do carpo que lembra uma construção do Egito e fica atrás do pisiforme. ~
+Pisiform bone ~ 1 ~ Osso do carpo em forma de ervilha, dentro do tendão do flexor ulnar do carpo. ~
+Trapezium bone ~ 1 ~ Osso do carpo que se articula com o polegar. ~ Local comum de artrose (rizartrose).
+Trapezoid bone ~ 1 ~ Osso do carpo que sustenta o segundo metacarpal. ~
+Capitate bone ~ 1 ~ É o maior osso do carpo, no centro da mão. ~
+Hamate bone ~ 1 ~ Osso do carpo que tem um gancho. ~
+metacarpais ~ 1 ~ São cinco e formam o esqueleto da palma. ~ A fratura do colo do quinto é a “fratura do boxeador”.
+falanges-proximais-mao ~ 1 ~ São as primeiras de cada dedo, logo depois da palma. ~
+falanges-medias-mao ~ 1 ~ O polegar não tem uma destas. ~
+falanges-distais-mao ~ 1 ~ Sustentam as unhas dos dedos da mão. ~
+Hip bone ~ 1 ~ Resulta da fusão de ílio, ísquio e púbis. ~
+Femur ~ 1 ~ É o osso mais longo do corpo. ~ Fratura do colo, comum em idosos, pode causar necrose da cabeça.
+Patella ~ 1 ~ É o maior osso sesamoide, no tendão do quadríceps. ~
+Tibia ~ 1 ~ Osso medial da perna, o que sustenta o peso. ~
+Fibula ~ 1 ~ Osso lateral e fino da perna. ~ O nervo fibular comum contorna o seu colo.
+Calcaneus ~ 1 ~ É o maior osso do tarso e recebe o tendão do tríceps sural. ~ É o maior osso do pé.
+Talus ~ 1 ~ Transmite o peso da perna ao pé e não recebe nenhuma inserção muscular. ~
+Navicular bone ~ 1 ~ Osso do pé em forma de barco, medial, à frente do tálus. ~
+Cuboid bone ~ 1 ~ Osso lateral do tarso, com nome de forma geométrica. ~
+Medial cuneiform bone ~ 1 ~ Em forma de cunha, é o maior dos três e sustenta o hálux. ~
+Intermediate cuneiform bone ~ 1 ~ Em forma de cunha, fica entre os outros dois. ~
+Lateral cuneiform bone ~ 1 ~ Em forma de cunha, fica ao lado do cuboide. ~
+metatarsais ~ 1 ~ São cinco ossos longos entre o tarso e as falanges. ~ Fraturas por estresse são comuns no segundo e no terceiro.
+falanges-proximais-pe ~ 1 ~ São as primeiras de cada dedo do pé. ~
+Thyroid cartilage ~ 1 ~ É a maior da laringe e forma o pomo de Adão. ~
+Cricoid cartilage ~ 1 ~ Tem forma de anel com sinete e é o único anel completo da via aérea. ~
+Arytenoid cartilage ~ 2 ~ Par de pequenas pirâmides onde se prendem as pregas vocais. ~
+Nasal septal cartilage ~ 2 ~ Forma a parte anterior da parede que divide o nariz. ~
+#cat acidentes
+Mastoid process ~ 1 ~ Saliência atrás da orelha, onde se insere o ECOM. ~
+Styloid process of temporal bone ~ 1 ~ Espinho fino e pontudo na base do crânio. ~ O nervo facial sai logo atrás dele.
+Petrous part of temporal bone ~ 1 ~ Pirâmide densa que contém a orelha interna. ~
+Squamous part of temporal bone ~ 1 ~ Parte plana, na lateral do crânio. ~
+External occipital protuberance ~ 1 ~ Saliência palpável na nuca, na linha mediana. ~
+Occipital condyle ~ 1 ~ Superfície que se articula com o atlas. ~
+Foramen magnum ~ 1 ~ Maior abertura do crânio, na transição entre o bulbo e a medula. ~
+Hypoglossal canal ~ 1 ~ Dá passagem ao XII par craniano. ~
+Superior nuchal line ~ 2 ~ Crista onde se prendem o trapézio e o esternocleidomastóideo. ~
+Sella turcica ~ 1 ~ Depressão no esfenoide que aloja a hipófise. ~
+Hypophysial fossa ~ 1 ~ Assento da pituitária. ~
+Greater wing ~ 1 ~ Projeção lateral do osso em forma de borboleta. ~
+Lesser wing ~ 1 ~ Projeção superior e anterior, que limita o canal óptico. ~
+Foramen ovale ~ 1 ~ Dá passagem ao nervo mandibular (V3). O nome descreve a forma. ~
+Foramen rotundum ~ 1 ~ Dá passagem ao nervo maxilar (V2). O nome descreve a forma. ~
+Foramen spinosum ~ 1 ~ Dá passagem à artéria meníngea média. ~
+Optic canal ~ 1 ~ Dá passagem ao II par craniano e à artéria oftálmica. ~
+Pterygoid process ~ 1 ~ Desce da base do crânio com duas lâminas. ~
+Anterior clinoid process ~ 2 ~ Ponta da asa menor, perto da sela. ~
+Mental foramen ~ 1 ~ Abertura na mandíbula por onde sai um ramo do nervo alveolar inferior. ~
+Body of mandible ~ 1 ~ Parte horizontal que sustenta os dentes inferiores. ~
+Mental protuberance ~ 1 ~ É a saliência do queixo. ~
+Glabella ~ 1 ~ Área lisa entre as sobrancelhas. ~
+Supercilliary arch ~ 1 ~ Saliência óssea acima da órbita. ~
+Superior temporal line ~ 2 ~ Crista curva na lateral do crânio. É a de cima entre duas paralelas. ~
+Dens axis ~ 1 ~ Projeção da segunda vértebra que serve de pivô. ~
+Anterior arch of atlas ~ 1 ~ Segmento curto da frente, em C1. ~
+Posterior arch of atlas ~ 1 ~ Segmento de trás, em C1. ~
+Spinous process ~ 1 ~ Projeção posterior da vértebra, palpável nas costas. ~
+Transverse process ~ 1 ~ Projeção lateral da vértebra. ~
+Vertebral body ~ 1 ~ Parte anterior e maciça, que sustenta o peso e toca os discos. ~
+Vertebral foramen ~ 1 ~ Abertura central, por onde passa a medula. ~
+Lamina of vertebral arch ~ 1 ~ Parte plana entre os processos transverso e espinhoso. ~ É retirada na laminectomia.
+Pedicle of vertebral arch ~ 1 ~ Une o corpo às lâminas. Entre dois deles sai o nervo espinal. ~
+Superior articular process of vertebra ~ 1 ~ Projeta-se para cima e forma a faceta com a peça de cima. ~
+Intervertebral foramen ~ 1 ~ Abertura por onde sai o nervo espinal. ~
+Foramen transversarium ~ 1 ~ Abertura por onde sobe a artéria vertebral. ~
+Promontory ~ 1 ~ Borda anterior da base do sacro, referência obstétrica. ~
+Sacral hiatus ~ 1 ~ Abertura na ponta de baixo do canal, usada na anestesia caudal. ~
+Median sacral crest ~ 1 ~ Fusão dos processos espinhosos do sacro. ~
+Acromion ~ 1 ~ Ponta lateral da espinha da escápula, no alto do ombro. ~
+Coracoid process ~ 1 ~ Projeção em forma de bico de corvo. ~
+Glenoid fossa ~ 1 ~ Recebe a cabeça do úmero. ~
+Spine of scapula ~ 1 ~ Crista que separa as fossas supraespinal e infraespinal. ~
+Supraspinous fossa ~ 1 ~ Depressão acima da crista posterior da escápula. ~
+Infraspinous fossa ~ 1 ~ Depressão abaixo da crista posterior da escápula. ~
+Subscapular fossa ~ 1 ~ Depressão na face costal da escápula. ~
+Inferior angle of scapula ~ 1 ~ Vértice de baixo, na altura da 7ª costela. ~
+Head of humerus ~ 1 ~ Esfera que se articula com a escápula. ~
+Greater tubercle ~ 1 ~ Recebe três tendões do manguito rotador. ~
+Lesser tubercle ~ 1 ~ Recebe o tendão do subescapular. ~
+Intertubercular sulcus ~ 1 ~ Canaleta do tendão da cabeça longa do bíceps. ~
+Surgical neck of humerus ~ 1 ~ Local estreito onde o osso costuma fraturar. ~ Relaciona-se com o nervo axilar.
+Anatomical neck of humerus ~ 1 ~ Sulco que limita a cabeça articular. ~
+Deltoid tuberosity ~ 1 ~ Rugosidade lateral onde se insere o músculo do ombro. ~
+Radial groove ~ 1 ~ Depressão espiral na face posterior do úmero. Fratura ali pode causar mão caída. ~ Fraturas aqui podem causar mão caída.
+Medial epicondyle of humerus ~ 1 ~ Origem comum dos flexores; o nervo ulnar passa atrás. ~
+Lateral epicondyle of humerus ~ 1 ~ Origem comum dos extensores. ~ Local da dor no cotovelo de tenista.
+Trochlea of humerus ~ 1 ~ Forma de carretel; articula-se com a ulna. ~
+Capitulum of humerus ~ 1 ~ Pequena esfera; articula-se com o rádio. ~
+Olecranon fossa ~ 1 ~ Recebe a ponta da ulna quando o cotovelo estende. ~
+Coronoid fossa ~ 2 ~ Depressão anterior que recebe a ulna na flexão. ~
+Olecranon ~ 1 ~ É a ponta do cotovelo. ~
+Coronoid process of ulna ~ 1 ~ Projeção anterior, abaixo da incisura troclear. ~
+Trochlear notch ~ 1 ~ Encaixe em forma de boca para o úmero. ~
+Head of radius ~ 1 ~ Disco proximal, envolvido pelo ligamento anular. ~
+Radial tuberosity ~ 1 ~ Local de inserção do bíceps. ~
+Radial styloid process ~ 1 ~ Ponta distal, do lado do polegar. ~
+Head of ulna ~ 1 ~ Fica na extremidade distal, perto do punho. ~
+Ulnar styloid process ~ 1 ~ Ponta distal, do lado do dedo mínimo. ~
+Iliac crest ~ 1 ~ Borda superior que se palpa na cintura. ~ Uma linha entre as duas passa por L4.
+Anterior superior iliac spine ~ 1 ~ Origem do sartório e do ligamento inguinal. ~ Referência para o ponto de McBurney.
+Anterior inferior iliac spine ~ 1 ~ Origem do reto femoral. ~
+Posterior superior iliac spine ~ 1 ~ Fica sob a “covinha” das costas. ~
+Ischial tuberosity ~ 1 ~ Apoia o peso quando nos sentamos. ~
+Ischial spine ~ 1 ~ Separa as duas incisuras; ponto de bloqueio do nervo pudendo. ~
+Acetabulum ~ 1 ~ Encaixe da cabeça do fêmur. ~
+Obturator foramen ~ 1 ~ Grande abertura fechada por uma membrana. ~
+Pubic tubercle ~ 1 ~ Fixa a ponta medial do ligamento inguinal. ~
+Greater sciatic notch ~ 1 ~ Recorte grande, por onde sai o músculo piriforme. ~
+Lesser sciatic notch ~ 2 ~ Recorte entre a espinha e o túber, por onde sai o obturador interno. ~
+Iliac fossa ~ 1 ~ Grande depressão na face interna da asa do quadril. ~
+Auricular surface of ilium ~ 2 ~ Articula-se com o sacro e tem forma de orelha. ~
+Head of femur ~ 1 ~ Esfera que se encaixa no quadril. ~
+Neck of femur ~ 1 ~ Une a esfera proximal ao corpo; fratura comum em idosos. ~
+Greater trochanter ~ 1 ~ Saliência lateral, inserção dos glúteos médio e mínimo. ~
+Lesser trochanter ~ 1 ~ Saliência medial, inserção do iliopsoas. ~
+Linea aspera ~ 1 ~ Crista longitudinal na face posterior do fêmur. ~
+Medial condyle of femur ~ 1 ~ Saliência articular distal, do lado de dentro. ~
+Lateral condyle of femur ~ 1 ~ Saliência articular distal, do lado de fora. ~
+Intercondylar fossa ~ 1 ~ Espaço onde se prendem os ligamentos cruzados. ~
+Adductor tubercle ~ 1 ~ Pequena saliência acima do epicôndilo medial. ~
+Gluteal tuberosity ~ 2 ~ Rugosidade alta e posterior do fêmur, que recebe um grande extensor do quadril. ~
+Tibial tuberosity ~ 1 ~ Local de inserção do ligamento da patela. ~ Dolorosa na doença de Osgood-Schlatter.
+Medial malleolus ~ 1 ~ Saliência interna do tornozelo, na tíbia. ~
+Lateral malleolus ~ 1 ~ Saliência externa do tornozelo, na fíbula. ~
+Tibial plateau ~ 1 ~ Superfície superior que recebe os côndilos do fêmur. ~
+Intercondylar eminence ~ 1 ~ Elevação entre as superfícies articulares superiores da tíbia. ~
+Medial condyle of tibia ~ 1 ~ Alargamento proximal, do lado de dentro. ~
+Lateral condyle of tibia ~ 1 ~ Alargamento proximal, do lado de fora. ~
+Soleal line ~ 2 ~ Crista oblíqua na face posterior da tíbia, abaixo do poplíteo. ~
+Head of fibula ~ 1 ~ Extremidade proximal, inserção do bíceps femoral. ~
+Neck of fibula ~ 1 ~ Região estreita, contornada por um nervo cuja lesão causa pé caído. ~
+Calcaneal tuberosity ~ 1 ~ Recebe o tendão de Aquiles. ~
+Sustentaculum tali ~ 1 ~ Prateleira medial do calcâneo, por onde passa o flexor longo do hálux. ~
+Trochlea of talus ~ 1 ~ Superfície em carretel que se articula com a perna. ~
+Head of talus ~ 1 ~ Articula-se com o navicular. ~
+Tuberosity of navicular bone ~ 2 ~ Principal inserção do tibial posterior. ~
+Laryngeal prominence ~ 1 ~ Saliência no pescoço, mais visível nos homens. ~
+#cat articulacoes
+Anterior cruciate ligament ~ 1 ~ Impede que a tíbia deslize para a frente. ~ Testado por Lachman e gaveta anterior.
+Posterior cruciate ligament ~ 1 ~ Impede que a tíbia deslize para trás. ~
+Medial meniscus ~ 1 ~ Tem forma de C e está preso ao ligamento colateral. ~ Lesiona-se mais que o outro.
+Lateral meniscus ~ 1 ~ Tem forma quase circular e é mais móvel. ~
+ligamento-colateral-tibial ~ 1 ~ Faixa larga na face interna do joelho. ~ Resiste ao estresse em valgo.
+Fibular collateral ligament ~ 1 ~ Cordão na face externa do joelho. ~ Resiste ao estresse em varo.
+Transverse ligament of knee ~ 2 ~ Une a frente dos dois meniscos. ~
+Infrapatellar fat pad ~ 2 ~ Coxim entre o ligamento da patela e a articulação. ~
+Pubic symphysis ~ 1 ~ Articulação cartilagínea na frente da pelve. ~
+Sacrotuberous ligament ~ 1 ~ É o maior dos dois que fecham as incisuras isquiáticas e chega ao túber isquiático. ~
+Sacrospinous ligament ~ 1 ~ É o menor e mais profundo dos dois que separam os forames isquiáticos. ~
+Obturator membrane ~ 1 ~ Fecha quase todo o grande forame do quadril. ~
+ligamento-iliofemoral ~ 1 ~ Tem forma de Y e é o ligamento mais forte do corpo. ~
+Pubofemoral ligament ~ 1 ~ Reforça a cápsula do quadril embaixo e na frente. ~
+Ischiofemoral ligament ~ 1 ~ Reforça a cápsula do quadril por trás. ~
+Ligament of head of femur ~ 1 ~ Fica dentro da articulação do quadril, preso à fóvea, e leva uma pequena artéria. ~
+Acetabular labrum ~ 1 ~ Anel de fibrocartilagem que aprofunda o encaixe do quadril. ~
+Anterior talofibular ligament ~ 1 ~ É o mais lesado na entorse do tornozelo. ~
+Calcaneofibular ligament ~ 1 ~ É o do meio entre os três ligamentos laterais do tornozelo. ~
+Posterior talofibular ligament ~ 1 ~ É o mais forte dos ligamentos laterais do tornozelo. ~
+Plantar calcaneonavicular ligament ~ 1 ~ É o “ligamento mola”, que sustenta a cabeça do tálus. ~
+Long plantar ligament ~ 1 ~ Vai do calcâneo ao cuboide e sustenta o arco lateral. ~
+Interosseous membrane of leg ~ 1 ~ Une a tíbia à fíbula e separa os compartimentos. ~
+Interosseous membrane of forearm ~ 1 ~ Une o rádio à ulna. ~
+Annular ligament of radius ~ 1 ~ Anel que abraça a cabeça do osso lateral do antebraço. ~ Escapa na pronação dolorosa da criança.
+Ulnar collateral ligament ~ 1 ~ Estabiliza o lado medial do cotovelo. ~ Lesão típica de arremessadores.
+Radial collateral ligament ~ 1 ~ Estabiliza o lado lateral do cotovelo. ~
+Glenoid labrum ~ 1 ~ Anel que aprofunda o encaixe do ombro. ~
+Coraco-acromial ligament ~ 1 ~ Forma um arco protetor sobre o manguito rotador. ~
+ligamento-coracoclavicular ~ 1 ~ Tem duas partes e suspende a escápula na clavícula. ~ Rompe-se nas luxações acromioclaviculares graves.
+Acromioclavicular ligament ~ 1 ~ Reforça a articulação no topo do ombro. ~
+Transverse humeral ligament ~ 2 ~ Segura o tendão da cabeça longa do bíceps no sulco. ~
+Articular disc of temporomandibular joint ~ 1 ~ Fibrocartilagem que divide a ATM em duas cavidades. ~
+Lateral temporomandibular ligament ~ 2 ~ Reforça a ATM por fora. ~
+Anterior longitudinal ligament ~ 1 ~ Faixa na frente dos corpos vertebrais, limita a extensão. ~
+Posterior longitudinal ligament ~ 1 ~ Faixa dentro do canal vertebral, atrás dos corpos. ~ É estreita, e por isso as hérnias saem posterolateralmente.
+Ligamenta flava ~ 1 ~ Unem as lâminas vertebrais e são ricos em elastina. O nome vem da cor. ~
+Supraspinous ligament ~ 1 ~ Une as pontas dos processos espinhosos. ~ É o primeiro ligamento atravessado na punção lombar.
+Interspinous ligaments ~ 1 ~ Ficam entre processos espinhosos vizinhos. ~
+Nuchal ligament ~ 1 ~ Reforço posterior do pescoço, do occipital a C7. ~
+#cat arterias
+Ascending aorta ~ 1 ~ Sai do ventrículo esquerdo e dá origem às coronárias. ~
+Aortic arch ~ 1 ~ Dá origem a três ramos para a cabeça e os membros superiores. ~
+Thoracic aorta ~ 1 ~ Desce no mediastino posterior até T12. ~
+Abdominal aorta ~ 1 ~ Vai de T12 a L4, onde se divide em duas. ~ Local mais comum de aneurisma.
+Brachiocephalic trunk ~ 1 ~ Primeiro ramo do arco, só existe do lado direito. ~
+Left common carotid artery ~ 1 ~ Segundo ramo do arco da aorta. ~
+Right common carotid artery ~ 1 ~ Ramo do tronco braquiocefálico que sobe pelo pescoço. ~
+Left subclavian artery ~ 1 ~ Terceiro ramo do arco da aorta. ~
+Right subclavian artery ~ 1 ~ Ramo do tronco braquiocefálico que segue para o membro superior. ~
+Internal carotid artery ~ 1 ~ Não dá ramos no pescoço; irriga o encéfalo e o olho. ~
+External carotid artery ~ 1 ~ Irriga a face e o couro cabeludo e tem oito ramos. ~
+Facial artery ~ 1 ~ Cruza a margem da mandíbula, onde se palpa o pulso. ~
+Maxillary artery ~ 1 ~ Ramo terminal profundo, que dá origem à meníngea média. ~
+Superficial temporal artery ~ 1 ~ Pulso palpável na frente da orelha. ~ É a artéria biopsiada na arterite de células gigantes.
+Occipital artery ~ 2 ~ Vai para a nuca e o couro cabeludo posterior. ~
+Middle meningeal artery ~ 1 ~ Entra pelo forame espinhoso. ~ Sua ruptura causa hematoma epidural.
+Vertebral artery ~ 1 ~ Sobe pelos forames transversários, da C6 à C1. ~
+Basilar artery ~ 1 ~ União das duas vertebrais, na frente da ponte. ~
+Anterior cerebral artery ~ 1 ~ Irriga a face medial do hemisfério. ~ Sua oclusão afeta mais a perna.
+arteria-cerebral-media ~ 1 ~ Irriga a face lateral do hemisfério. ~ É a mais acometida no AVC; afeta mais face e braço.
+Posterior cerebral artery ~ 1 ~ Irriga o lobo occipital. ~ Sua oclusão causa hemianopsia homônima.
+Anterior communicating artery ~ 1 ~ Une os dois lados na frente do polígono de Willis. ~ Local mais comum de aneurisma cerebral.
+Posterior communicating artery ~ 1 ~ Une a carótida interna à circulação posterior. ~ Seu aneurisma comprime o III par.
+Ophthalmic artery ~ 1 ~ Primeiro ramo intracraniano da carótida interna. ~
+Axillary artery ~ 1 ~ Começa na margem lateral da 1ª costela e é dividida em três pelo peitoral menor. ~
+Brachial artery ~ 1 ~ É a artéria em que se mede a pressão. ~
+Deep brachial artery ~ 1 ~ Acompanha o nervo radial atrás do úmero. ~
+Radial artery ~ 1 ~ Pulso palpado no punho, do lado do polegar. ~
+Ulnar artery ~ 1 ~ No punho, passa do lado do dedo mínimo. ~
+Superficial palmar arch ~ 1 ~ Formado principalmente pela artéria ulnar. ~
+Deep palmar arch ~ 1 ~ Formado principalmente pela artéria radial. ~
+Internal thoracic artery ~ 1 ~ Desce ao lado do esterno. ~ É muito usada na ponte de safena/mamária.
+Posterior intercostal arteries ~ 1 ~ Correm no sulco da costela, abaixo da veia. ~
+Coeliac trunk ~ 1 ~ Primeiro ramo ímpar da aorta abdominal, com três ramos. ~
+Left gastric artery ~ 1 ~ Menor ramo do tronco celíaco, segue a curvatura menor. ~
+Common hepatic artery ~ 1 ~ Ramo do tronco celíaco que segue para a direita. ~
+Proper hepatic artery ~ 2 ~ Sobe com o ducto colédoco e a veia porta, depois da gastroduodenal. ~
+Splenic artery ~ 1 ~ É tortuosa e corre na borda superior do pâncreas. ~
+Gastroduodenal artery ~ 1 ~ Passa atrás do duodeno. ~ Sangra nas úlceras duodenais posteriores.
+Superior mesenteric artery ~ 1 ~ Irriga o intestino médio e nasce em L1. ~
+Inferior mesenteric artery ~ 1 ~ Irriga o intestino posterior e nasce em L3. ~
+Ileocolic artery ~ 1 ~ Irriga o íleo terminal, o ceco e o apêndice. ~
+Left renal artery ~ 1 ~ Vai da aorta ao rim, no lado do baço. ~
+Right renal artery ~ 1 ~ Passa atrás da veia cava inferior. ~
+Left testicular artery ~ 2 ~ Ramo longo da aorta que desce até o escroto. ~
+Common iliac artery ~ 1 ~ Resulta da bifurcação da aorta em L4. ~
+External iliac artery ~ 1 ~ Vira femoral ao passar sob o ligamento inguinal. ~
+Internal iliac artery ~ 1 ~ Irriga as vísceras da pelve. ~
+Femoral artery ~ 1 ~ Pulso palpado no meio do ligamento inguinal. ~ Acesso frequente para cateterismo.
+Deep femoral artery ~ 1 ~ Principal irrigação da coxa. ~
+Popliteal artery ~ 1 ~ Fica atrás do joelho. ~
+Anterior tibial artery ~ 1 ~ Desce no compartimento anterior da perna. ~
+Posterior tibial artery ~ 1 ~ Pulso palpado atrás do maléolo medial. ~
+Fibular artery ~ 1 ~ Irriga o compartimento lateral da perna. ~
+Dorsalis pedis artery ~ 1 ~ Pulso palpado no peito do pé. ~
+Plantar arch ~ 2 ~ Curva profunda na sola do pé, que dá os ramos metatarsais. ~
+Right coronary artery ~ 1 ~ Corre entre o átrio e o ventrículo do lado do fígado e costuma irrigar os nós SA e AV. ~
+Left coronary artery ~ 1 ~ Tronco curto que se divide em dois ramos principais. ~
+Anterior interventricular artery ~ 1 ~ Corre no sulco entre os ventrículos, na frente. ~ É a “viúva-negra” (widow maker).
+Circumflex artery of heart ~ 1 ~ Nasce ao lado da interventricular anterior e dá a volta até a face posterior. ~
+Pulmonary trunk ~ 1 ~ Sai do ventrículo direito e leva sangue venoso. ~
+Right pulmonary artery ~ 1 ~ Leva sangue venoso ao pulmão de três lobos. ~
+Left pulmonary artery ~ 1 ~ Leva sangue venoso ao pulmão de dois lobos. ~
+#cat veias
+Superior vena cava ~ 1 ~ Drena a cabeça e os membros superiores para o átrio direito. ~
+veia-cava-inferior ~ 1 ~ Maior veia do corpo, sobe à direita da aorta. ~
+Right brachiocephalic vein ~ 1 ~ União da subclávia com a jugular interna, do lado mais curto. ~
+Left brachiocephalic vein ~ 1 ~ Cruza a linha mediana na frente dos ramos do arco da aorta. ~
+Internal jugular vein ~ 1 ~ Continuação do seio sigmoide, dentro da bainha carótica. ~ Muito usada para acesso venoso central.
+External jugular vein ~ 1 ~ Fica superficial, cruzando o ECOM. ~ Sua turgência indica pressão venosa alta.
+Left subclavian vein ~ 1 ~ Passa na frente do escaleno anterior; recebe o ducto torácico. ~
+Right subclavian vein ~ 1 ~ Passa na frente do escaleno anterior, do lado do fígado. ~
+Axillary vein ~ 1 ~ Continuação da basílica com as braquiais. ~
+Cephalic vein ~ 1 ~ Veia superficial na face lateral do braço, no sulco deltopeitoral. ~
+Basilic vein ~ 1 ~ Veia superficial na face medial do braço. ~
+Median cubital vein ~ 1 ~ É a veia preferida para coleta de sangue. ~
+Azygos vein ~ 1 ~ Sobe à direita da coluna e deságua na cava superior. ~
+Hepatic portal vein ~ 1 ~ União da mesentérica superior com a esplênica. ~ Sua hipertensão causa varizes esofágicas.
+Splenic vein ~ 1 ~ Corre atrás do pâncreas. ~
+Superior mesenteric vein ~ 1 ~ Drena o intestino médio, à direita da artéria de mesmo nome. ~
+Inferior mesenteric vein ~ 1 ~ Drena o intestino posterior, em geral para a esplênica. ~
+Hepatic veins ~ 1 ~ Drenam o fígado direto para a cava inferior. ~
+Left renal vein ~ 1 ~ Cruza na frente da aorta e recebe a gonadal esquerda. ~ Sua compressão causa a síndrome do quebra-nozes.
+Right renal vein ~ 1 ~ É a mais curta das duas. ~
+Common iliac vein ~ 1 ~ As duas se unem em L5 para formar a cava inferior. ~
+External iliac vein ~ 1 ~ Continuação da femoral dentro da pelve. ~
+Internal iliac vein ~ 1 ~ Drena as vísceras da pelve. ~
+Femoral vein ~ 1 ~ É medial à artéria no trígono da coxa. ~
+Popliteal vein ~ 1 ~ Fica atrás do joelho. ~
+Great saphenous vein ~ 1 ~ É a veia mais longa do corpo e passa na frente do maléolo medial. ~ Usada na revascularização do miocárdio.
+Small saphenous vein ~ 1 ~ Sobe atrás do maléolo lateral até a fossa poplítea. ~
+Superior sagittal sinus ~ 1 ~ Canal venoso na linha média, logo abaixo da calvária. ~
+Transverse sinus ~ 1 ~ Canal venoso horizontal, na margem fixa do tentório. ~
+Sigmoid sinus ~ 1 ~ Faz uma curva em S no temporal e vira a jugular interna. ~
+Straight sinus ~ 1 ~ Canal venoso na união da foice com o tentório. Recebe a veia magna. ~
+Cavernous sinus ~ 1 ~ Fica ao lado da sela turca; a carótida interna o atravessa. ~
+Coronary sinus ~ 1 ~ Recebe a maior parte do sangue venoso do coração. ~
+Great cardiac vein ~ 1 ~ Acompanha a descendente anterior. ~
+Facial vein ~ 1 ~ Comunica-se com o seio cavernoso pela oftálmica. ~ Explica o “triângulo perigoso da face”.
+#cat nervos
+Olfactory nerve (I) ~ 1 ~ Par craniano sensitivo que atravessa o etmoide. ~
+Optic nerve (II) ~ 1 ~ Par craniano que leva a visão ao quiasma. ~
+Oculomotor nerve (III) ~ 1 ~ Inerva quatro dos seis músculos que movem o olho e contrai a pupila. ~ Sua lesão causa olho “para baixo e para fora”, ptose e midríase.
+Trochlear nerve (IV) ~ 1 ~ É o par mais fino e o único que sai pela face posterior do tronco encefálico. ~
+Trigeminal nerve (V) ~ 1 ~ Dá sensibilidade à face, com três divisões. ~
+Ophthalmic nerve ~ 1 ~ Primeira divisão do V par, sai pela fissura orbital superior. ~
+Maxillary nerve ~ 1 ~ Segunda divisão do V par, sai pelo forame redondo. ~
+Abducens nerve (VI) ~ 1 ~ Inerva só o reto lateral. ~
+Facial nerve (VII) ~ 1 ~ Move os músculos da mímica e atravessa a parótida. ~ Paralisia de Bell atinge a hemiface inteira.
+Vestibulocochlear nerve (VIII) ~ 1 ~ Audição e equilíbrio. ~
+Glossopharyngeal nerve (IX) ~ 1 ~ Gosto do terço posterior da língua e reflexo do vômito (aferente). ~
+Vagus nerve (X) ~ 1 ~ Vai do crânio ao abdome; é o grande parassimpático. ~ Sua lesão desvia a úvula para o lado são.
+Accessory nerve (XI) ~ 1 ~ Inerva o trapézio e o ECOM. ~
+Hypoglossal nerve (XII) ~ 1 ~ Move a língua. ~
+Inferior alveolar nerve ~ 1 ~ Entra na mandíbula e é bloqueado pelo dentista. ~
+Lingual nerve ~ 1 ~ Ramo de V3. Recebe a corda do tímpano, que traz fibras do paladar. ~
+Chorda tympani ~ 2 ~ Ramo do VII que leva o gosto dos dois terços anteriores da língua. ~
+Axillary nerve ~ 1 ~ Contorna o colo cirúrgico do úmero. ~
+Musculocutaneous nerve ~ 1 ~ Perfura o coracobraquial e inerva os flexores do braço. ~
+Median nerve ~ 1 ~ Passa pelo túnel do carpo. ~
+Ulnar nerve ~ 1 ~ Passa atrás do epicôndilo medial. ~ Sua lesão causa mão em garra.
+Radial nerve ~ 1 ~ Corre no sulco espiral do úmero. ~ Sua lesão causa mão caída.
+Long thoracic nerve ~ 1 ~ Inerva o serrátil anterior. ~ Sua lesão causa escápula alada.
+Suprascapular nerve ~ 1 ~ Vem do tronco superior do plexo braquial e inerva dois músculos do manguito. ~
+Thoracodorsal nerve ~ 1 ~ Inerva o latíssimo do dorso. ~
+Dorsal scapular nerve ~ 2 ~ Inerva os romboides. ~
+Superior trunk of brachial plexus ~ 1 ~ Formado por C5 e C6. ~ Sua lesão é a paralisia de Erb-Duchenne.
+Middle trunk of brachial plexus ~ 1 ~ Continuação de C7. ~
+Inferior trunk of brachial plexus ~ 1 ~ Formado por C8 e T1. ~ Sua lesão é a paralisia de Klumpke.
+Posterior cord of brachial plexus ~ 1 ~ Dá origem aos nervos axilar e radial. ~
+Intercostal nerves ~ 1 ~ Correm entre as costelas. ~
+Iliohypogastric nerve ~ 2 ~ Ramo de L1 para a pele acima do púbis. ~
+Ilio-inguinal nerve ~ 1 ~ Ramo de L1 que sai pelo anel superficial junto do funículo espermático. ~
+Genitofemoral nerve ~ 1 ~ Desce sobre o psoas; ligado ao reflexo cremastérico. ~
+Lateral femoral cutaneous nerve ~ 1 ~ Sua compressão causa a meralgia parestésica. ~
+Femoral nerve ~ 1 ~ Inerva os extensores do joelho (L2–L4). ~
+Obturator nerve ~ 1 ~ Inerva os adutores da coxa. ~
+Saphenous nerve ~ 1 ~ Dá sensibilidade à face medial da perna. ~
+Superior gluteal nerve ~ 1 ~ Sai acima do piriforme. Sua lesão causa o sinal de Trendelenburg. ~ Sua lesão causa a marcha de Trendelenburg.
+Sciatic nerve ~ 1 ~ É o nervo mais calibroso do corpo. ~
+Tibial nerve ~ 1 ~ Inerva a panturrilha e a planta do pé. ~
+Common fibular nerve ~ 1 ~ Ramo lateral do isquiático. Sua lesão causa o pé caído. ~ É o nervo mais lesado do membro inferior.
+Deep fibular nerve ~ 1 ~ Inerva os dorsiflexores do pé. ~
+Superficial fibular nerve ~ 1 ~ Inerva os músculos que fazem eversão. ~
+Sural nerve ~ 1 ~ Muito usado em biópsia e enxerto de nervo. ~
+Pudendal nerve ~ 1 ~ Principal nervo do períneo (S2–S4). ~
+Medial plantar nerve ~ 1 ~ Equivale ao mediano, na sola do pé. ~
+Lateral plantar nerve ~ 1 ~ Equivale ao ulnar, na sola do pé. ~
+Sympathetic trunk ~ 1 ~ Cadeia de gânglios ao lado da coluna. ~
+Cauda equina ~ 1 ~ Raízes que descem abaixo de L2, como um rabo de cavalo. ~
+#cat encefalo
+Precentral gyrus ~ 1 ~ Contém o córtex motor primário. ~
+Postcentral gyrus ~ 1 ~ Contém o córtex somatossensitivo primário. ~
+Central sulcus ~ 1 ~ Separa o lobo frontal do parietal. ~
+sulco-lateral ~ 1 ~ Separa o lobo temporal do frontal e do parietal. ~
+giro-frontal-inferior ~ 1 ~ No hemisfério dominante, contém a área da fala motora. ~
+Middle frontal gyrus ~ 1 ~ Abriga a área que move os olhos para o lado oposto (campo ocular). ~
+Superior frontal gyrus ~ 1 ~ Corre ao lado da fissura longitudinal, na frente do sulco pré-central. ~
+Superior temporal gyrus (Lateral part) ~ 1 ~ No hemisfério dominante, contém a área de Wernicke. ~
+Middle temporal gyrus ~ 1 ~ Fica entre dois sulcos paralelos, abaixo da área auditiva. ~
+Inferior temporal gyrus ~ 1 ~ Fica logo acima da fossa média do crânio, na face lateral. ~
+Supramarginal gyrus ~ 1 ~ Contorna a ponta do sulco lateral. ~
+Angular gyrus ~ 1 ~ Contorna a ponta do sulco temporal superior. ~ Sua lesão causa a síndrome de Gerstmann.
+Superior parietal lobule ~ 1 ~ Fica acima do sulco intraparietal. ~
+Precuneus ~ 1 ~ Face medial do lobo parietal. ~
+Cuneus ~ 1 ~ Cunha acima do sulco calcarino. ~
+Lingual gyrus ~ 1 ~ Fica abaixo do sulco calcarino. ~
+Calcarine sulcus ~ 1 ~ Ao seu redor está o córtex visual primário. ~
+Parieto-occipital sulcus ~ 1 ~ Separa dois lobos na face medial. ~
+giro-cingulo ~ 1 ~ Fica logo acima do corpo caloso e faz parte do sistema límbico. ~
+Medial occipitotemporal gyrus (Parahippocampal*) ~ 1 ~ Fica na face inferior; sua ponta é o unco. ~ O unco comprime o III par nas herniações.
+Corpus callosum ~ 1 ~ Maior comissura entre os hemisférios. ~
+Fornix ~ 1 ~ Arco de fibras que sai do hipocampo. ~
+Septum pellucidum ~ 1 ~ Lâmina fina entre os ventrículos laterais. ~
+Hippocampus ~ 1 ~ Essencial para formar memórias; o nome lembra um cavalo-marinho. ~
+Amygdaloid body ~ 1 ~ Núcleo do medo, na ponta do lobo temporal. ~
+Thalamus ~ 1 ~ Estação de quase todas as vias sensitivas. ~
+Hypothalamus ~ 1 ~ Controla a hipófise, a fome e a temperatura. ~
+Caudate nucleus ~ 1 ~ Tem forma de C e acompanha o ventrículo lateral. ~ Atrofia na doença de Huntington.
+Putamen ~ 1 ~ Parte lateral do núcleo lentiforme. ~
+Globus pallidus ~ 1 ~ Parte medial do núcleo lentiforme. ~
+Lateral ventricle ~ 1 ~ Cavidade em C dentro de cada hemisfério. ~
+Third ventricle ~ 1 ~ Fenda entre os dois tálamos. ~
+Fourth ventricle ~ 1 ~ Fica entre a ponte e o cerebelo. ~
+Aqueduct of midbrain ~ 1 ~ Canal estreito entre dois ventrículos. ~ Sua obstrução causa hidrocefalia.
+Midbrain ~ 1 ~ Parte mais alta do tronco encefálico. ~
+Pons ~ 1 ~ Parte do meio do tronco encefálico. ~
+Medulla oblongata ~ 1 ~ Parte mais baixa do tronco encefálico, com os centros respiratórios. ~
+Olive ~ 1 ~ Saliência lateral à pirâmide. ~
+Pyramid of medulla oblongata ~ 1 ~ Contém o trato corticoespinal, que cruza logo abaixo. ~
+Superior colliculus ~ 1 ~ Reflexos visuais, no teto do mesencéfalo. ~
+Inferior colliculus ~ 1 ~ Via auditiva, no teto do mesencéfalo. ~
+Red nucleus ~ 1 ~ Estrutura do mesencéfalo rica em ferro, ligada ao cerebelo. ~
+Optic chiasm ~ 1 ~ Cruzamento parcial das fibras da visão. ~ Sua compressão causa hemianopsia bitemporal.
+Mamillary body ~ 1 ~ Par de saliências do hipotálamo ligadas à memória. ~ Lesado na síndrome de Wernicke-Korsakoff.
+Tonsil of cerebellum ~ 1 ~ Pode herniar pelo forame magno. ~
+Flocculus ~ 1 ~ Participa do equilíbrio e dos movimentos dos olhos. ~
+Falx cerebri ~ 1 ~ Dobra da dura-máter entre os hemisférios. ~
+Tentorium cerebelli ~ 1 ~ Dobra da dura-máter que separa o lobo occipital do que está abaixo. ~
+Gracile fasciculus ~ 2 ~ Leva tato fino e propriocepção da metade inferior do corpo. ~
+Cuneate fasciculus ~ 2 ~ Leva tato fino e propriocepção da metade superior do corpo. ~
+Lateral corticospinal tract ~ 2 ~ Principal via da motricidade voluntária. ~
+Lateral spinothalamic tract ~ 2 ~ Leva dor e temperatura. ~
+#cat orgaos
+Left ventricle ~ 1 ~ Câmara de parede mais espessa, bombeia para a aorta. ~
+Right ventricle ~ 1 ~ Câmara mais anterior, bombeia para o tronco pulmonar. ~
+Left atrium ~ 1 ~ Câmara mais posterior, recebe as veias pulmonares. ~ Seu aumento pode comprimir o esôfago.
+Right atrium ~ 1 ~ Recebe as duas cavas e o seio coronário. ~
+pulmao-direito ~ 1 ~ Tem três lobos. ~ Corpos estranhos aspirados costumam vir para este lado.
+pulmao-esquerdo ~ 1 ~ Tem dois lobos e a incisura cardíaca. ~
+Superior lobe of right lung ~ 2 ~ Fica acima da fissura horizontal. ~
+Middle lobe of right lung ~ 2 ~ Fica entre as fissuras horizontal e oblíqua. ~
+Inferior lobe of right lung ~ 2 ~ Fica abaixo da fissura oblíqua, do lado do fígado. ~
+Superior lobe of left lung ~ 2 ~ Contém a língula. ~
+Inferior lobe of left lung ~ 2 ~ Fica abaixo da fissura oblíqua, do lado do coração. ~
+Trachea ~ 1 ~ Tubo com anéis em C, bifurca-se em T4/T5. ~
+Right main bronchus ~ 1 ~ É mais largo, curto e vertical. ~
+Left main bronchus ~ 1 ~ É mais longo e horizontal, passa sob o arco da aorta. ~
+faringe ~ 1 ~ Tubo muscular comum ao ar e ao alimento. ~
+Nasopharynx ~ 2 ~ Fica atrás do nariz e recebe a tuba auditiva. ~
+Oropharynx ~ 2 ~ Fica atrás da boca. ~
+Laryngopharynx ~ 2 ~ É a parte mais baixa da faringe e continua no esôfago. ~
+Epiglottis ~ 1 ~ Lâmina que protege a laringe ao engolir. ~
+Tongue ~ 1 ~ Órgão muscular do paladar e da fala. ~
+Soft palate ~ 1 ~ Parte móvel do céu da boca. ~
+Uvula of palate ~ 1 ~ É a “campainha” da garganta. ~
+Parotid gland ~ 1 ~ É a maior das salivares, na frente da orelha. ~ Inflama na caxumba.
+Submandibular gland ~ 1 ~ Produz a maior parte da saliva em repouso. Seu ducto abre ao lado do frênulo da língua. ~ Local mais comum de cálculo salivar.
+Sublingual gland ~ 1 ~ É a menor das três grandes salivares, no assoalho da boca. ~
+Oesophagus ~ 1 ~ Tubo muscular atrás da traqueia, atravessa o diafragma em T10. ~
+Stomach ~ 1 ~ Tem fundo, corpo e antro. ~
+Duodenum ~ 1 ~ Tem forma de C e abraça a cabeça do pâncreas. ~
+Jejunum ~ 1 ~ Parte móvel do intestino delgado, presa pelo mesentério. ~
+Ascending colon ~ 1 ~ Sobe pelo lado direito do abdome. ~
+Transverse colon ~ 1 ~ Cruza o abdome da direita para a esquerda. ~
+Descending colon ~ 1 ~ Vai da flexura esquerda até a fossa ilíaca esquerda. ~
+Sigmoid colon ~ 1 ~ Tem forma de S, na fossa ilíaca esquerda. ~ Local mais comum de divertículos e de volvo.
+Vermiform appendix ~ 1 ~ Projeção em forma de verme, presa ao ceco. ~
+Liver ~ 1 ~ Maior glândula do corpo, no hipocôndrio direito. ~
+Gallbladder ~ 1 ~ Armazena a bile. ~
+Bile duct ~ 1 ~ Leva a bile até o duodeno. ~ Sua obstrução causa icterícia.
+Pancreas ~ 1 ~ Glândula endócrina e exócrina, atrás do estômago. ~
+Pancreatic duct ~ 1 ~ Une-se ao colédoco na ampola hepatopancreática. ~
+Greater omentum ~ 1 ~ “Avental” de gordura que pende do estômago sobre o intestino. ~
+Lesser omentum ~ 1 ~ Liga o fígado ao estômago e ao duodeno. ~
+Kidney ~ 1 ~ Órgão retroperitoneal em forma de feijão. ~
+Suprarenal gland ~ 1 ~ Fica sobre o polo superior do rim e produz cortisol. ~
+Ureter ~ 1 ~ Tubo que cruza os vasos ilíacos até a bexiga. ~ Tem três estreitamentos onde param os cálculos.
+Renal pelvis ~ 1 ~ Funil que coleta a urina. ~
+Urinary bladder ~ 1 ~ Reservatório atrás da sínfise púbica. ~
+Urethra ~ 1 ~ Canal final da urina. ~
+Prostate ~ 1 ~ Fica abaixo da bexiga e envolve o início da uretra. ~
+Seminal gland ~ 1 ~ Produz a maior parte do sêmen, atrás da bexiga. ~
+Ductus deferens ~ 1 ~ Leva os espermatozoides no funículo espermático. ~ É seccionado na vasectomia.
+Testis ~ 1 ~ Gônada masculina. ~
+Epididymis ~ 1 ~ Onde os espermatozoides amadurecem. ~
+Thyroid gland ~ 1 ~ Tem dois lobos e um istmo, na frente da traqueia. ~
+Superior parathyroid gland ~ 1 ~ Controla o cálcio. É o par de cima, atrás da tireoide. ~
+Inferior parathyroid gland ~ 1 ~ Controla o cálcio. É o par de baixo, atrás da tireoide. ~
+hipofise ~ 1 ~ “Glândula mestra”, na sela turca. ~
+Pineal gland ~ 1 ~ Produz melatonina. ~
+#cat linfaticos
+Spleen ~ 1 ~ Fica no hipocôndrio esquerdo, sob as costelas 9 a 11. ~ É o órgão mais lesado no trauma fechado do abdome.
+timo ~ 1 ~ Amadurece os linfócitos T e regride na vida adulta. ~
+Palatine tonsil ~ 1 ~ Fica entre os arcos da garganta e inflama nas amigdalites. ~
+Submandibular nodes ~ 1 ~ Drenam a face e a boca. ~
+Submental nodes ~ 1 ~ Ficam sob o queixo. ~
+Jugulodigastric node ~ 1 ~ Drena a tonsila palatina, perto do ângulo da mandíbula. ~
+Supraclavicular nodes ~ 1 ~ O aumento do esquerdo (Virchow) sugere câncer abdominal. ~
+Central axillary nodes ~ 1 ~ Drenam a mama e o membro superior. ~
+Apical axillary nodes ~ 2 ~ Último grupo antes do tronco subclávio, acima do peitoral menor. ~
+Parasternal nodes ~ 1 ~ Drenam a parte medial da mama. ~
+Superolateral superficial inguinal nodes ~ 1 ~ Drenam a região glútea e a parede abdominal. ~
+Inferior superficial inguinal nodes ~ 1 ~ Recebem a linfa que sobe junto da veia safena magna. ~
+Coeliac nodes ~ 1 ~ Ficam ao redor do primeiro ramo ímpar da aorta abdominal. ~
+Cubital nodes ~ 1 ~ Ficam na dobra do braço com o antebraço. ~
+Occipital nodes ~ 1 ~ Drenam a parte de trás do couro cabeludo. ~
+#cat sentidos
+Cornea ~ 1 ~ Camada transparente da frente do olho. ~
+Sclera ~ 1 ~ É o “branco do olho”. ~
+Iris ~ 1 ~ Dá a cor dos olhos. ~
+Lens ~ 1 ~ Opacifica na catarata. ~
+Retina ~ 1 ~ Camada com os fotorreceptores. ~
+Vitreous body ~ 1 ~ Gel que preenche o fundo do olho. ~
+Anterior chamber of eyeball ~ 2 ~ Espaço com humor aquoso na frente da íris. ~
+Lacrimal gland ~ 1 ~ Produz a lágrima, no canto superior e lateral da órbita. ~
+Lacrimal sac ~ 1 ~ Recolhe a lágrima no canto medial. ~
+Nasolacrimal duct ~ 1 ~ Leva a lágrima ao meato nasal inferior. ~
+Tympanic membrane ~ 1 ~ Separa a orelha externa da média. ~
+Auditory tube ~ 1 ~ Liga a orelha média à nasofaringe. ~ É mais horizontal na criança, o que facilita a otite.
+Cochlea ~ 1 ~ Órgão em caracol da audição. ~
+Vestibule ~ 1 ~ Parte da orelha interna ligada ao equilíbrio. ~
+#cat superficie
+Epigastric region ~ 1 ~ Quadrante central de cima do abdome. ~
+Umbilical region ~ 1 ~ Quadrante central do abdome. ~
+Hypogastric region ~ 1 ~ Quadrante central de baixo do abdome. ~
+Hypochondriac region ~ 1 ~ Fica sob o rebordo costal. ~
+Lateral region of abdomen ~ 1 ~ Quadrante lateral, na altura do umbigo. ~
+Inguinal region ~ 1 ~ É a virilha. ~ Local das hérnias mais comuns.
+Femoral triangle ~ 1 ~ De lateral para medial: nervo, artéria e veia. ~
+Popliteal fossa ~ 1 ~ Depressão atrás do joelho. ~
+Cubital fossa ~ 1 ~ Depressão na frente do cotovelo. ~
+Radial foveola ~ 1 ~ Depressão entre os tendões do polegar. ~ Dor aqui sugere fratura do escafoide.
+Carotid triangle ~ 1 ~ Local para palpar o pulso do pescoço. ~
+Submandibular triangle ~ 1 ~ Fica sob o corpo da mandíbula. ~
+Submental triangle ~ 1 ~ Fica sob o queixo. ~
+Muscular triangle ~ 1 ~ Contém os músculos infra-hióideos. ~
+Deltopectoral triangle ~ 1 ~ A veia cefálica passa por aqui. ~
+Triangle of auscultation ~ 1 ~ Área fina das costas, boa para o estetoscópio. ~
+Gluteal region ~ 1 ~ Injeções vão no quadrante superior e lateral. ~
+Pectoral region ~ 1 ~ Parte da frente do tórax. ~
+Mammary region ~ 1 ~ Fica ao redor da papila. ~
+Scapular region ~ 1 ~ Cobre o osso triangular das costas. ~
+Lumbar region ~ 1 ~ Parte baixa das costas. ~
+Sacral region ~ 1 ~ Fica entre as nádegas e a lombar. ~
+Deltoid region ~ 1 ~ Arredondado do ombro. ~
+Tragus ~ 1 ~ Saliência na frente do meato acústico. ~ Dói à compressão na otite externa.
+Helix ~ 1 ~ Borda externa da orelha. ~
+Antihelix ~ 1 ~ Curva interna, paralela à borda da orelha. ~
+Lobule of auricle ~ 1 ~ Parte mole onde se usa brinco. ~
+Philtrum ~ 1 ~ Sulco entre o nariz e o lábio. ~
