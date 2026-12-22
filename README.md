@@ -1,6 +1,6 @@
-# Camadas
+# AnatomyS
 
-Versão 1.0 beta 1.
+Versão 1.0 beta 2.
 
 App de estudo de anatomia humana em 3D: mostra a estrutura, você digita o nome, e a revisão volta no dia certo. Funciona no navegador, instala na tela inicial e abre sem internet.
 

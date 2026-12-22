@@ -2,7 +2,7 @@ declare const __APP_VERSAO__: string
 export function Sobre() {
   return (
     <main className="pagina">
-      <h1>Sobre o Camadas</h1><p className="ajuda">Versão {__APP_VERSAO__.replace(/^(\d+)\.(\d+)\.\d+-beta\.(\d+)$/, '$1.$2 beta $3')}</p>
+      <h1>Sobre o AnatomyS</h1><p className="ajuda">Versão {__APP_VERSAO__.replace(/^(\d+)\.(\d+)\.\d+-beta\.(\d+)$/, '$1.$2 beta $3')}</p>
       <p>Um atlas em 3D para treinar anatomia: ver, lembrar o nome e rever no dia certo.</p>
       <section><h2>Colocar na tela inicial</h2>
         <p><b>iPhone e iPad:</b> abra no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p>

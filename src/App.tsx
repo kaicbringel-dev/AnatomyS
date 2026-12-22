@@ -45,7 +45,7 @@ export function App() {
     <div className={`app ${rodada ? 'em-sessao' : 'rota-' + rota} ${comPalco ? 'com-palco' : 'sem-palco'}`}>
       {!rodada && (
         <header className="topo">
-          <a className="marca" href="#/">Camadas</a>
+          <a className="marca" href="#/">AnatomyS</a>
           <nav className="abas" aria-label="Seções">
             {abas.map(([r, nome, ic]) => (
               <a key={r} href={r === 'estudar' ? '#/' : '#/' + r} aria-current={rota === r ? 'page' : undefined}>

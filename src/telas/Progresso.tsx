@@ -12,8 +12,8 @@ export function Progresso({ atlas, comeca, soRevisar }: { atlas: Atlas; comeca: 
   const linhas = CATS.map((c) => { const l = atlas.itens.filter((i) => i.q && i.cat === c.id); let f = 0, a = 0; for (const i of l) { const x = d.cartoes[chave('d', i.id)] ?? d.cartoes[chave('e', i.id)]; if (x) { if (firme(x)) f++; else a++ } } return { ...c, total: l.length, f, a } })
   const seq = sequencia(d.dias), [hf, hc] = d.dias[dia()] ?? [0, 0], vistas = Object.keys(d.cartoes).length
 
-  const exporta = () => { const u = URL.createObjectURL(new Blob([JSON.stringify(dados())], { type: 'application/json' })), a = document.createElement('a'); a.href = u; a.download = `camadas-${dia()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 5000); setMsg('Cópia salva nos seus downloads.') }
-  const importa = async (f?: File) => { if (!f) return; let g = null; try { g = valida(JSON.parse(await f.text())) } catch { /* inválido */ } if (!g) { setMsg('Esse arquivo não é uma cópia do Camadas.'); return } if (confirm(`Trocar o progresso deste aparelho pela cópia, que tem ${Object.keys(g.cartoes).length} estruturas estudadas?`)) { muda(g); setMsg('Progresso restaurado.') } }
+  const exporta = () => { const u = URL.createObjectURL(new Blob([JSON.stringify(dados())], { type: 'application/json' })), a = document.createElement('a'); a.href = u; a.download = `anatomys-${dia()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 5000); setMsg('Cópia salva nos seus downloads.') }
+  const importa = async (f?: File) => { if (!f) return; let g = null; try { g = valida(JSON.parse(await f.text())) } catch { /* inválido */ } if (!g) { setMsg('Esse arquivo não é uma cópia do AnatomyS.'); return } if (confirm(`Trocar o progresso deste aparelho pela cópia, que tem ${Object.keys(g.cartoes).length} estruturas estudadas?`)) { muda(g); setMsg('Progresso restaurado.') } }
 
   const Previsao = <section><h2>Próximos dias</h2><ol className="semana">{semana.map((s, i) => <li key={s.t} title={`${s.n} para revisar`}><span>{s.n || ''}</span><i style={{ height: `${(s.n / maior) * 100}%` }} className={s.n ? '' : 'zero'} /><small>{i === 0 ? 'Hoje' : new Date(s.t).toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', '')}</small></li>)}</ol></section>
   const Dificeis = dificeis.length > 0 && <section><h2>As que mais escapam</h2><ul className="lista">{dificeis.map(({ k, it, c }) => <li key={k}><span>{it.pt}</span><small>{c.l > 0 ? `esqueceu ${c.l} ${c.l === 1 ? 'vez' : 'vezes'}` : 'difícil'}, volta {c.p ? 'hoje' : intervalo(Math.round((c.v - hoje) / DIA)).replace(/^(\d)/, 'em $1')}</small></li>)}</ul><button className="secundario" onClick={() => comeca(dificeis.map(({ k, it }) => ({ it, t: k[0] as 'd' | 'e' })), false, 'As que mais escapam')}>Treinar estas</button></section>
@@ -36,7 +36,7 @@ export function Progresso({ atlas, comeca, soRevisar }: { atlas: Atlas; comeca: 
       <section><h2>Cópia de segurança</h2><p>O progresso fica só neste aparelho. Salve uma cópia para levar a outro ou para não perder.</p>
         <div className="ajudas"><button onClick={exporta}>Salvar cópia</button><button onClick={() => arq.current?.click()}>Restaurar cópia</button><input ref={arq} type="file" accept="application/json,.json" hidden onChange={(e) => { void importa(e.target.files?.[0]); e.target.value = '' }} /></div>{msg && <p role="status" className="recado">{msg}</p>}</section>
       <section><h2>Aparência</h2><div className="ajudas">{([['auto', 'Igual ao aparelho'], ['claro', 'Claro'], ['escuro', 'Escuro']] as const).map(([v, t]) => <button key={v} aria-pressed={d.tema === v} onClick={() => muda({ tema: v })}>{t}</button>)}</div></section>
-      <p><a href="#/sobre">Sobre o Camadas, créditos e como instalar</a></p>
+      <p><a href="#/sobre">Sobre o AnatomyS, créditos e como instalar</a></p>
     </main>
   )
 }

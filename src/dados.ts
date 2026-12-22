@@ -7,6 +7,7 @@ import { daParaTocar } from './vistas.ts'
 export type ModoEstudo = 'digitar' | 'encontrar' | 'prova'
 export interface Escolha { cats: Cat[]; regs: number[]; niv: 1 | 2 | 3; modo: ModoEstudo; tam: number }
 export interface Guardado { v: 1; cartoes: Record<string, Cartao>; notas: Record<string, string>; dias: Record<string, [number, number]>; tema: 'auto' | 'claro' | 'escuro'; escolha: Escolha }
+// O app se chamava Camadas na beta 1. A chave ficou para ninguém perder o progresso.
 const CHAVE = 'camadas:v1'
 const VAZIO = (): Guardado => ({ v: 1, cartoes: {}, notas: {}, dias: {}, tema: 'auto', escolha: { cats: ['ossos'], regs: [], niv: 1, modo: 'digitar', tam: 10 } })
 
