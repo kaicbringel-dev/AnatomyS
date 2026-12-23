@@ -1,12 +1,12 @@
 // Funciona sem internet. O build preenche a versão e a lista de arquivos (veja vite.config.ts).
-const APP = 'camadas-app-7c7c1c154e', ATLAS = 'camadas-atlas', V = 'a49bc05e', ARQUIVOS = ["./","assets/atkinson-hyperlegible-next-latin-ext-wght-italic-Cigfgs4r.woff2","assets/atkinson-hyperlegible-next-latin-ext-wght-normal-C6vrW8VD.woff2","assets/atkinson-hyperlegible-next-latin-wght-italic-DC5MiAaX.woff2","assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2","assets/index-CTssLOvy.js","assets/index-F0djSFhi.css","atlas/atlas.json","icone-180.png","icone-192.png","icone-512.png","icone-mascara-512.png","icone.svg","manifest.webmanifest"]
+const APP = 'anatomys-app-463a623bef', ATLAS = 'anatomys-atlas', V = 'a49bc05e', ARQUIVOS = ["./","assets/atkinson-hyperlegible-next-latin-ext-wght-italic-Cigfgs4r.woff2","assets/atkinson-hyperlegible-next-latin-ext-wght-normal-C6vrW8VD.woff2","assets/atkinson-hyperlegible-next-latin-wght-italic-DC5MiAaX.woff2","assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2","assets/index-Bi3GjzFx.js","assets/index-F0djSFhi.css","atlas/atlas.json","icone-180.png","icone-192.png","icone-512.png","icone-mascara-512.png","icone.svg","manifest.webmanifest"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(APP).then((c) => c.addAll(ARQUIVOS.map((u) => new Request(u, { cache: 'reload' })))))
 })
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith('camadas-app-') && k !== APP) await caches.delete(k)
+    for (const k of await caches.keys()) if (k.startsWith('anatomys-app-') && k !== APP) await caches.delete(k)
     const c = await caches.open(ATLAS)
     for (const r of await c.keys()) if (new URL(r.url).searchParams.get('v') !== V) await c.delete(r)
     await self.clients.claim()

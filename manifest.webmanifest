@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Camadas: estudo de anatomia",
-  "short_name": "Camadas",
+  "name": "AnatomyS: estudo de anatomia",
+  "short_name": "AnatomyS",
   "description": "Estude anatomia humana em 3D: veja a estrutura, digite o nome e revise na hora certa.",
   "lang": "pt-BR",
   "start_url": "./",
